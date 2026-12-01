@@ -1,58 +1,58 @@
 [0] Config.pm:307> INFO - This is Biber 2.19
 [0] Config.pm:310> INFO - Logfile is 'citas.blg'
-[47] biber:340> INFO - === mié nov 25, 2026, 16:02:05
-[57] Biber.pm:419> INFO - Reading 'citas.bcf'
-[99] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[99] Biber.pm:979> INFO - Found 17 citekeys in bib section 1
-[99] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[99] Biber.pm:979> INFO - Found 24 citekeys in bib section 2
-[99] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[100] Biber.pm:979> INFO - Found 22 citekeys in bib section 3
-[100] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[100] Biber.pm:979> INFO - Found 6 citekeys in bib section 4
-[100] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[100] Biber.pm:979> INFO - Found 17 citekeys in bib section 5
-[100] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[100] Biber.pm:979> INFO - Found 5 citekeys in bib section 6
-[100] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[100] Biber.pm:979> INFO - Found 22 citekeys in bib section 7
-[101] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[129] Biber.pm:4419> INFO - Processing section 1
-[135] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 1
-[138] bibtex.pm:1713> INFO - LaTeX decoding ...
-[188] bibtex.pm:1519> INFO - Found BibTeX data source 'ref-l-DUEK.bib'
-[262] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[262] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[262] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[271] Biber.pm:4419> INFO - Processing section 2
-[271] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 2
-[361] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[361] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[361] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[377] Biber.pm:4419> INFO - Processing section 3
-[377] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 3
-[460] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[460] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[460] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[474] Biber.pm:4419> INFO - Processing section 4
-[474] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 4
-[501] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[501] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[501] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[505] Biber.pm:4419> INFO - Processing section 5
-[505] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 5
-[567] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[567] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[567] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[576] Biber.pm:4419> INFO - Processing section 6
-[576] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 6
-[595] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[595] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[595] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[598] Biber.pm:4419> INFO - Processing section 7
-[598] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 7
-[677] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[677] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[677] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[690] bbl.pm:660> INFO - Writing 'citas.bbl' with encoding 'UTF-8'
-[714] bbl.pm:763> INFO - Output to citas.bbl
+[50] biber:340> INFO - === mar dic  1, 2026, 12:25:41
+[60] Biber.pm:419> INFO - Reading 'citas.bcf'
+[105] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[105] Biber.pm:979> INFO - Found 17 citekeys in bib section 1
+[105] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[106] Biber.pm:979> INFO - Found 24 citekeys in bib section 2
+[106] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[106] Biber.pm:979> INFO - Found 22 citekeys in bib section 3
+[106] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[106] Biber.pm:979> INFO - Found 6 citekeys in bib section 4
+[106] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[107] Biber.pm:979> INFO - Found 17 citekeys in bib section 5
+[107] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[107] Biber.pm:979> INFO - Found 5 citekeys in bib section 6
+[107] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[107] Biber.pm:979> INFO - Found 22 citekeys in bib section 7
+[107] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[138] Biber.pm:4419> INFO - Processing section 1
+[144] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 1
+[147] bibtex.pm:1713> INFO - LaTeX decoding ...
+[200] bibtex.pm:1519> INFO - Found BibTeX data source 'ref-l-DUEK.bib'
+[279] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[279] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[279] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[288] Biber.pm:4419> INFO - Processing section 2
+[288] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 2
+[383] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[383] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[383] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[400] Biber.pm:4419> INFO - Processing section 3
+[400] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 3
+[489] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[489] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[489] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[503] Biber.pm:4419> INFO - Processing section 4
+[503] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 4
+[531] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[531] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[531] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[535] Biber.pm:4419> INFO - Processing section 5
+[536] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 5
+[597] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[597] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[597] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[606] Biber.pm:4419> INFO - Processing section 6
+[607] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 6
+[626] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[626] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[626] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[629] Biber.pm:4419> INFO - Processing section 7
+[629] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-DUEK.bib' for section 7
+[713] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[713] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[713] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[726] bbl.pm:660> INFO - Writing 'citas.bbl' with encoding 'UTF-8'
+[752] bbl.pm:763> INFO - Output to citas.bbl

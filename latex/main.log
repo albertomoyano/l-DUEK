@@ -1,7 +1,7 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  25 NOV 2026 16:37
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  1 DEC 2026 12:24
  restricted system commands enabled.
 **latex/main.tex
-(/home/alberto/01_Final-Git/Duek/latex/main.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 Lua module: luaotfload 2023-08-31 3.26 Lua based OpenType font support
@@ -59,9 +59,9 @@ mf-var/luatex-cache/generic/names/luaotfload-names.luc.gz)
 \belowcaptionskip=\skip49
 \bibindent=\dimen139
 )
-(/home/alberto/01_Final-Git/Duek/latex/preambulo-proyecto.tex)
-(/home/alberto/01_Final-Git/Duek/latex/preambulo-contrato.tex
-(/home/alberto/01_Final-Git/Duek/latex/preambulo-contrato-comun.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/preambulo-proyecto.tex)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/preambulo-contrato.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/preambulo-contrato-comun.tex
 (/usr/share/texlive/texmf-dist/tex/generic/ulem/ulem.sty
 \UL@box=\box51
 \UL@hyphenbox=\box52
@@ -951,7 +951,7 @@ Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
 \gbSiglaTmp=\skip82
 \gbGlosarioSangria=\skip83
 
-(/home/alberto/01_Final-Git/Duek/latex/cita-verona-modern-config.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/cita-verona-modern-config.tex
 (/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.sty
 Package: biblatex 2023/03/05 v3.19 programmable bibliographies (PK/MW)
 
@@ -1250,14 +1250,14 @@ Package: blx-case-expl3 2023/03/05 v3.19 expl3 case changing code for biblatex
 Package biblatex Info: Delimiter 'multinamedelim' in context '' already defined
 , overwriting on input line 68.
 )
-(/home/alberto/01_Final-Git/Duek/latex/cita-cadenas-es.tex)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/cita-cadenas-es.tex)
 (/usr/share/texlive/texmf-dist/tex/latex/esindex/esindex.sty
 Package: esindex 2019/10/10 v1.7 Spanish indexes (and more)
 \everyesindex=\toks45
 )
 \c@gbpieza=\count489
 )
-(/home/alberto/01_Final-Git/Duek/latex/preambulo-estetica.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/preambulo-estetica.tex
 (/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
 Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
 \calc@Acount=\count490
@@ -1897,7 +1897,7 @@ Inserting `new linebreak callback' in `post_linebreak_filter'.
 Inserting `Our overfull box reporting function' in `hpack_quality'.)
 \gbanchologo=\skip117
 )
-(/home/alberto/01_Final-Git/Duek/latex/preambulo-hyperref.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/preambulo-hyperref.tex
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
 Package: hyperref 2024-01-20 v7.01h Hypertext links for LaTeX
 
@@ -2041,19 +2041,19 @@ Package: ifdraft 2016/05/16 v1.4 Detect class options draft and final (HO)
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 
-(/home/alberto/01_Final-Git/Duek/latex/main.aux
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.aux
 LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
 
-(/home/alberto/01_Final-Git/Duek/latex/c-fm-10-INTRODUCCION.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-01-CAP01.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-02-CAP02.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-03-CAP03.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-04-CAP04.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-05-CAP05.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-06-CAP06.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-bm-10-CODA.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-bm-11-CV-AUTORES.aux))
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-fm-10-INTRODUCCION.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-01-CAP01.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-02-CAP02.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-03-CAP03.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-04-CAP04.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-05-CAP05.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-06-CAP06.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-bm-10-CODA.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-bm-11-CV-AUTORES.aux))
 \openout1 = main.aux
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 49.
@@ -2136,7 +2136,7 @@ Package biblatex Info: Data encoding 'utf8' specified.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
 
-(/home/alberto/01_Final-Git/Duek/latex/main.bbl)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.bbl)
 Package biblatex Info: Reference section=0 on input line 49.
 Package biblatex Info: Reference segment=0 on input line 49.
 
@@ -2222,8 +2222,8 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
 Package hyperref Info: Link coloring ON on input line 49.
-(/home/alberto/01_Final-Git/Duek/latex/main.out)
-(/home/alberto/01_Final-Git/Duek/latex/main.out)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.out)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.out)
 \@outlinefile=\write9
 
 \openout9 = main.out
@@ -2250,7 +2250,7 @@ File: media/logo-portada.png Graphic file (type png)
 <use media/logo-portada.png>
 Package luatex.def Info: media/logo-portada.png  used on input line 70.
 (luatex.def)             Requested size: 312.9803pt x 39.51653pt.
- [5</home/alberto/01_Final-Git/Duek/media/logo-portada.png>]
+ [5</home/alberto/Dropbox/01_Final-Git/Duek/media/logo-portada.png>]
 <media/logo-coleccion.png, id=107, 312.9291pt x 56.8524pt>
 File: media/logo-coleccion.png Graphic file (type png)
 <use media/logo-coleccion.png>
@@ -2265,7 +2265,7 @@ LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
  [6
 
 
-</home/alberto/01_Final-Git/Duek/media/logo-coleccion.png>]
+</home/alberto/Dropbox/01_Final-Git/Duek/media/logo-coleccion.png>]
 Package biblatex Info: Resetting trackers on input line 72.
 LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/m/n' will be
 (Font)              scaled to size 14.12686pt on input line 72.
@@ -2275,7 +2275,8 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/m/n' will be
 (Font)              scaled to size 16.95224pt on input line 72.
-(/home/alberto/01_Final-Git/Duek/latex/main.toc
+
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.toc
 LaTeX Info: Redefining \sptext on input line 1.
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
@@ -2299,12 +2300,13 @@ LaTeX Info: Redefining \% on input line 77.
 ]
 \openout2 = c-fm-10-INTRODUCCION.aux
 
-(/home/alberto/01_Final-Git/Duek/latex/c-fm-10-INTRODUCCION.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-fm-10-INTRODUCCION.tex
 \blx@maxsegment@1=\count536
 \blx@sectionciteorder@1=\count537
 Package biblatex Info: Reference section=1 on input line 2.
 Package biblatex Info: Setting label 'refsection:1' on input line 2.
- [8
+
+[8
 
 
 ]
@@ -2326,8 +2328,7 @@ LaTeX Info: Redefining \. on input line 24.
 LaTeX Info: Redefining \% on input line 24.
 LaTeX Info: Redefining \. on input line 24.
 LaTeX Info: Redefining \% on input line 24.
-
-[10]
+ [10]
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/it' will be
 (Font)              scaled to size 11.79993pt on input line 25.
 LaTeX Info: Redefining \. on input line 28.
@@ -2412,7 +2413,7 @@ LaTeX Info: Redefining \% on input line 77.
  [22]
 \openout2 = c-a-01-CAP01.aux
 
-(/home/alberto/01_Final-Git/Duek/latex/c-a-01-CAP01.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-01-CAP01.tex
 \blx@maxsegment@2=\count538
 \blx@sectionciteorder@2=\count539
 Package biblatex Info: Reference section=2 on input line 2.
@@ -2536,12 +2537,11 @@ LaTeX Info: Redefining \. on input line 86.
 LaTeX Info: Redefining \% on input line 86.
  [20]
 \openout2 = c-a-02-CAP02.aux
- (/home/alberto/01_Final-Git/Duek/latex/c-a-02-CAP02.tex
+ (/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-02-CAP02.tex
 \blx@maxsegment@3=\count540
 \blx@sectionciteorder@3=\count541
 Package biblatex Info: Reference section=3 on input line 2.
 Package biblatex Info: Setting label 'refsection:3' on input line 2.
-
 Capítulo 2.
 Package biblatex Info: Resetting trackers on input line 4.
 LaTeX Info: Redefining \. on input line 24.
@@ -2671,7 +2671,7 @@ LaTeX Info: Redefining \% on input line 90.
  [43]
 \openout2 = c-a-03-CAP03.aux
 
-(/home/alberto/01_Final-Git/Duek/latex/c-a-03-CAP03.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-03-CAP03.tex
 \blx@maxsegment@4=\count542
 \blx@sectionciteorder@4=\count543
 Package biblatex Info: Reference section=4 on input line 2.
@@ -2768,7 +2768,7 @@ LaTeX Info: Redefining \% on input line 94.
 
 [60]
 \openout2 = c-a-04-CAP04.aux
- (/home/alberto/01_Final-Git/Duek/latex/c-a-04-CAP04.tex
+ (/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-04-CAP04.tex
 \blx@maxsegment@5=\count544
 \blx@sectionciteorder@5=\count545
 Package biblatex Info: Reference section=5 on input line 2.
@@ -2880,13 +2880,13 @@ LaTeX Info: Redefining \. on input line 98.
 LaTeX Info: Redefining \% on input line 98.
  [79]
 \openout2 = c-a-05-CAP05.aux
- (/home/alberto/01_Final-Git/Duek/latex/c-a-05-CAP05.tex
+
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-05-CAP05.tex
 \blx@maxsegment@6=\count546
 \blx@sectionciteorder@6=\count547
 Package biblatex Info: Reference section=6 on input line 2.
 Package biblatex Info: Setting label 'refsection:6' on input line 2.
-
-[80
+ [80
 
 
 
@@ -2973,7 +2973,7 @@ LaTeX Info: Redefining \% on input line 102.
  [95]
 \openout2 = c-a-06-CAP06.aux
 
-(/home/alberto/01_Final-Git/Duek/latex/c-a-06-CAP06.tex
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-06-CAP06.tex
 \blx@maxsegment@7=\count548
 \blx@sectionciteorder@7=\count549
 Package biblatex Info: Reference section=7 on input line 2.
@@ -3106,7 +3106,7 @@ LaTeX Info: Redefining \% on input line 106.
  [119]
 \openout2 = c-bm-10-CODA.aux
 
-(/home/alberto/01_Final-Git/Duek/latex/c-bm-10-CODA.tex [120
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-bm-10-CODA.tex [120
 
 
 
@@ -3122,20 +3122,21 @@ LaTeX Info: Redefining \. on input line 16.
 LaTeX Info: Redefining \% on input line 16.
 LaTeX Info: Redefining \. on input line 16.
 LaTeX Info: Redefining \% on input line 16.
- [122]
-LaTeX Info: Redefining \. on input line 20.
-LaTeX Info: Redefining \% on input line 20.
-LaTeX Info: Redefining \. on input line 20.
-LaTeX Info: Redefining \% on input line 20.
 
-[123])
+[122]
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+ [123])
 LaTeX Info: Redefining \. on input line 110.
 LaTeX Info: Redefining \% on input line 110.
 LaTeX Info: Redefining \. on input line 110.
 LaTeX Info: Redefining \% on input line 110.
  [124]
 \openout2 = c-bm-11-CV-AUTORES.aux
- (/home/alberto/01_Final-Git/Duek/latex/c-bm-11-CV-AUTORES.tex
+
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-bm-11-CV-AUTORES.tex
 Package biblatex Info: Resetting trackers on input line 2.
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/b/n' will be
 (Font)              scaled to size 11.79993pt on input line 5.
@@ -3143,8 +3144,7 @@ LaTeX Info: Redefining \. on input line 16.
 LaTeX Info: Redefining \% on input line 16.
 LaTeX Info: Redefining \. on input line 16.
 LaTeX Info: Redefining \% on input line 16.
-
-[125
+ [125
 
 
 
@@ -3155,9 +3155,10 @@ LaTeX Info: Redefining \. on input line 122.
 LaTeX Info: Redefining \% on input line 122.
 LaTeX Info: Redefining \. on input line 122.
 LaTeX Info: Redefining \% on input line 122.
- [126]
+
+[126]
 Package biblatex Info: Resetting trackers on input line 123.
- (/home/alberto/01_Final-Git/Duek/latex/names.ind
+ (/home/alberto/Dropbox/01_Final-Git/Duek/latex/names.ind
 Package biblatex Info: Resetting trackers on input line 1.
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/b/n' will be
 (Font)              scaled to size 10.61993pt on input line 8.
@@ -3192,20 +3193,20 @@ File: se-utf32be.def 2019/11/29 v1.12 stringenc: UTF-32BE
 Package imakeidx Warning: Remember to run lualatex again after calling
 (imakeidx)                `\imki@messagenames '.
 
-(/home/alberto/01_Final-Git/Duek/latex/main.aux
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.aux
 LaTeX Info: Redefining \sptext on input line 13.
 LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
 
-(/home/alberto/01_Final-Git/Duek/latex/c-fm-10-INTRODUCCION.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-01-CAP01.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-02-CAP02.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-03-CAP03.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-04-CAP04.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-05-CAP05.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-a-06-CAP06.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-bm-10-CODA.aux)
-(/home/alberto/01_Final-Git/Duek/latex/c-bm-11-CV-AUTORES.aux))
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-fm-10-INTRODUCCION.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-01-CAP01.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-02-CAP02.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-03-CAP03.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-04-CAP04.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-05-CAP05.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-a-06-CAP06.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-bm-10-CODA.aux)
+(/home/alberto/Dropbox/01_Final-Git/Duek/latex/c-bm-11-CV-AUTORES.aux))
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -3238,7 +3239,7 @@ tinus-fonts/LibertinusSerif-Italic.otf></usr/share/texlive/texmf-dist/fonts/open
 type/ibm/plex/IBMPlexSansCondensed-SemiBold.otf></usr/share/texlive/texmf-dist/f
 onts/opentype/ibm/plex/IBMPlexSansCondensed-Regular.otf></usr/share/texlive/texm
 f-dist/fonts/opentype/public/libertinus-fonts/LibertinusSerif-Regular.otf>
-Output written on main.pdf (152 pages, 659401 bytes).
+Output written on main.pdf (152 pages, 659414 bytes).
 
 PDF statistics: 1907 PDF objects out of 2073 (max. 8388607)
  1602 compressed objects within 17 object streams
