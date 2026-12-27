@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  1 DEC 2026 12:24
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  15 DEC 2026 21:47
  restricted system commands enabled.
 **latex/main.tex
 (/home/alberto/Dropbox/01_Final-Git/Duek/latex/main.tex
@@ -3162,19 +3162,19 @@ Package biblatex Info: Resetting trackers on input line 123.
 Package biblatex Info: Resetting trackers on input line 1.
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/b/n' will be
 (Font)              scaled to size 10.61993pt on input line 8.
-LaTeX Info: Redefining \. on input line 84.
-LaTeX Info: Redefining \% on input line 84.
-LaTeX Info: Redefining \. on input line 84.
-LaTeX Info: Redefining \% on input line 84.
+LaTeX Info: Redefining \. on input line 87.
+LaTeX Info: Redefining \% on input line 87.
+LaTeX Info: Redefining \. on input line 87.
+LaTeX Info: Redefining \% on input line 87.
  [127
 
 
 
 ]
-LaTeX Info: Redefining \. on input line 201.
-LaTeX Info: Redefining \% on input line 201.
-LaTeX Info: Redefining \. on input line 201.
-LaTeX Info: Redefining \% on input line 201.
+LaTeX Info: Redefining \. on input line 203.
+LaTeX Info: Redefining \% on input line 203.
+LaTeX Info: Redefining \. on input line 203.
+LaTeX Info: Redefining \% on input line 203.
  [128])
 LaTeX Info: Redefining \. on input line 125.
 LaTeX Info: Redefining \% on input line 125.
@@ -3219,18 +3219,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 )
 
 Here is how much of LuaTeX's memory you used:
- 57074 strings out of 476553
- 4447630,2848258 words of node,token memory allocated
- 4095193 words of node memory still in use:
-   3584 hlist, 4 vlist, 771 rule, 10 ins, 59573 disc, 1496 local_par, 88 math, 6
-5399 glue, 32091 kern, 5150 penalty, 534 margin_kern, 374331 glyph, 24022 attrib
-ute, 4359 glue_spec, 12049 attribute_list, 1149 write, 112 pdf_literal, 1381 pdf
-_start_link, 1392 pdf_end_link, 19 pdf_dest, 833 pdf_action, 3815 pdf_colorstack
+ 57073 strings out of 476553
+ 4447626,2848258 words of node,token memory allocated
+ 4094283 words of node memory still in use:
+   3582 hlist, 4 vlist, 771 rule, 10 ins, 59561 disc, 1495 local_par, 88 math, 6
+5388 glue, 32088 kern, 5147 penalty, 534 margin_kern, 374254 glyph, 24006 attrib
+ute, 4355 glue_spec, 12041 attribute_list, 1149 write, 112 pdf_literal, 1379 pdf
+_start_link, 1390 pdf_end_link, 19 pdf_dest, 832 pdf_action, 3811 pdf_colorstack
 , 4 pdf_setmatrix, 4 pdf_save, 4 pdf_restore nodes
-   avail lists: 1:4,2:73,3:280,4:550,5:173,6:142,7:2879,8:113,9:554,10:32,11:200
+   avail lists: 1:5,2:73,3:268,4:546,5:163,6:136,7:2747,8:113,9:540,10:32,11:190
 
- 77409 multiletter control sequences out of 65536+600000
- 90 fonts using 26930147 bytes
+ 77408 multiletter control sequences out of 65536+600000
+ 90 fonts using 26930079 bytes
  113i,7n,125p,2166b,3587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-fonts/Libertinus
 Serif-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSan
@@ -3239,10 +3239,10 @@ tinus-fonts/LibertinusSerif-Italic.otf></usr/share/texlive/texmf-dist/fonts/open
 type/ibm/plex/IBMPlexSansCondensed-SemiBold.otf></usr/share/texlive/texmf-dist/f
 onts/opentype/ibm/plex/IBMPlexSansCondensed-Regular.otf></usr/share/texlive/texm
 f-dist/fonts/opentype/public/libertinus-fonts/LibertinusSerif-Regular.otf>
-Output written on main.pdf (152 pages, 659414 bytes).
+Output written on main.pdf (152 pages, 659441 bytes).
 
-PDF statistics: 1907 PDF objects out of 2073 (max. 8388607)
- 1602 compressed objects within 17 object streams
+PDF statistics: 1906 PDF objects out of 2073 (max. 8388607)
+ 1601 compressed objects within 17 object streams
  329 named destinations out of 1000 (max. 131072)
  341 words of extra memory for PDF output out of 10000 (max. 100000000)
 

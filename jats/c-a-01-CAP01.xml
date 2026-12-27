@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="b9d4407d61f9956cd3158df39dfa9d960ab1a275aee317503a6e107e08bdec7b"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-26"><info>
   <title>Pantallas apagadas y una difícil convivencia: los y las adolescentes</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">a</bibliomisc>
   <bibliomisc role="orden-seccion">01</bibliomisc>
   <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
@@ -353,7 +354,7 @@
       <author>
         <personname>
           <surname>de Singly</surname>
-          <firstname>Francois</firstname>
+          <firstname>François</firstname>
         </personname>
       </author>
       <editor role="organizer">

@@ -585,7 +585,9 @@
    <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:active-pattern document="" id="gbp-bib" name="gbp-bib"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
    <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
    <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
    <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>

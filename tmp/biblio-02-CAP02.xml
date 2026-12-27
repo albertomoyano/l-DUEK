@@ -237,7 +237,7 @@
       <author>
         <personname>
           <surname>de Singly</surname>
-          <firstname>Francois</firstname>
+          <firstname>François</firstname>
         </personname>
       </author>
       <citetitle pubwork="book">Las sociologías del individuo</citetitle>
@@ -392,6 +392,26 @@
       <pubdate>2021</pubdate>
       <issuenum>40</issuenum>
       <bibliosource><link xlink:href="https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/1446">https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/1446</link></bibliosource>
+    </biblioentry>
+    <biblioentry xml:id="bib-5287-NAVARRO2022" pubwork="book">
+      <editor role="organizer">
+        <personname>
+          <surname>Navarro</surname>
+          <firstname>Fernando</firstname>
+        </personname>
+      </editor>
+      <editor role="organizer">
+        <personname>
+          <surname>Semán</surname>
+          <firstname>Pablo</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Dolores, experiencias, salidas. Un reporte de las juventudes durante la pandemia en el AMBA</citetitle>
+      <publisher>
+        <publishername>RGC Libros</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2022</pubdate>
     </biblioentry>
     <biblioentry xml:id="bib-4239-MARTIN2023" pubwork="article">
       <author>

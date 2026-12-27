@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="55ef1a09911069edbeb2d1c547649493f80fb6b6c04c30c4100e80f27874f65e"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-27"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="67807180868f1813fdc3d16c0eb065f5ae71a505fb120ada7718f8ab2094d835"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-27"><info>
   <title>Trabajar, estudiar y cuidar en pandemia: experiencias de tres jóvenes en el AMBA</title>
   <titleabbrev>Trabajar, estudiar y cuidar en pandemia:...</titleabbrev>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">a</bibliomisc>
   <bibliomisc role="orden-seccion">02</bibliomisc>
   <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
@@ -352,7 +353,7 @@
   </para>
   <blockquote>
     <para>
-      <quote>las personas jóvenes tuvieron que enfrentar situaciones que implicaban exigencias superiores a las que habían enfrentado hasta el momento o a las que esperaban enfrentar. A veces debieron asumir cargas inesperadas dentro de los hogares, otras cargaron con las consecuencias del empobrecimiento de sus familias y, en general, se vieron obligados a tomar parte de situaciones educativas poco comunes en las que se enfrentaban a prácticas que implicaban para muchísimos de ellos imposibilidades materiales</quote> (Semán, 2022: 187).
+      <quote>las personas jóvenes tuvieron que enfrentar situaciones que implicaban exigencias superiores a las que habían enfrentado hasta el momento o a las que esperaban enfrentar. A veces debieron asumir cargas inesperadas dentro de los hogares, otras cargaron con las consecuencias del empobrecimiento de sus familias y, en general, se vieron obligados a tomar parte de situaciones educativas poco comunes en las que se enfrentaban a prácticas que implicaban para muchísimos de ellos imposibilidades materiales</quote> <biblioref linkend="bib-5287-NAVARRO2022"/> <phrase role="cite-suffix">pág. 187</phrase>.
     </para>
   </blockquote>
   <para>
@@ -613,7 +614,7 @@
       <author>
         <personname>
           <surname>de Singly</surname>
-          <firstname>Francois</firstname>
+          <firstname>François</firstname>
         </personname>
       </author>
       <citetitle pubwork="book">Las sociologías del individuo</citetitle>
@@ -768,6 +769,26 @@
       <pubdate>2021</pubdate>
       <issuenum>40</issuenum>
       <bibliosource><link xlink:href="https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/1446">https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/1446</link></bibliosource>
+    </biblioentry>
+    <biblioentry xml:id="bib-5287-NAVARRO2022" pubwork="book">
+      <editor role="organizer">
+        <personname>
+          <surname>Navarro</surname>
+          <firstname>Fernando</firstname>
+        </personname>
+      </editor>
+      <editor role="organizer">
+        <personname>
+          <surname>Semán</surname>
+          <firstname>Pablo</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Dolores, experiencias, salidas. Un reporte de las juventudes durante la pandemia en el AMBA</citetitle>
+      <publisher>
+        <publishername>RGC Libros</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2022</pubdate>
     </biblioentry>
     <biblioentry xml:id="bib-4239-MARTIN2023" pubwork="article">
       <author>

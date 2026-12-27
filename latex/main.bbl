@@ -853,10 +853,10 @@
     \endentry
     \entry{4266-DESINGLY2000}{incollection}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=f21fa55e39ef6fc0ec32a3277adef1b8}{%
+        {{un=0,uniquepart=base,hash=2cbc0935e0ac8b575db8141f650a93d5}{%
            family={{de Singly}},
            familyi={d\bibinitperiod},
-           given={Francois},
+           given={François},
            giveni={F\bibinitperiod},
            givenun=0}}%
       }
@@ -866,13 +866,11 @@
            familyi={P\bibinitperiod},
            given={Clarice\bibnamedelima Ehlers},
            giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
-        {{hash=0fb2c2e8a53844d70e5f2304ad70b139}{%
-           family={Singly},
-           familyi={S\bibinitperiod},
+        {{hash=2cbc0935e0ac8b575db8141f650a93d5}{%
+           family={{de Singly}},
+           familyi={d\bibinitperiod},
            given={François},
-           giveni={F\bibinitperiod},
-           prefix={de},
-           prefixi={d\bibinitperiod}}}%
+           giveni={F\bibinitperiod}}}%
         {{hash=2a1bd01809c539c3fa8e651cc10d87a7}{%
            family={Cicchelli},
            familyi={C\bibinitperiod},
@@ -885,15 +883,15 @@
       \list{publisher}{1}{%
         {Editora FGV}%
       }
-      \strng{namehash}{f21fa55e39ef6fc0ec32a3277adef1b8}
-      \strng{fullhash}{f21fa55e39ef6fc0ec32a3277adef1b8}
-      \strng{bibnamehash}{f21fa55e39ef6fc0ec32a3277adef1b8}
-      \strng{authorbibnamehash}{f21fa55e39ef6fc0ec32a3277adef1b8}
-      \strng{authornamehash}{f21fa55e39ef6fc0ec32a3277adef1b8}
-      \strng{authorfullhash}{f21fa55e39ef6fc0ec32a3277adef1b8}
-      \strng{editorbibnamehash}{5aa03baf40089e4df5d2e074c88d5a3e}
+      \strng{namehash}{2cbc0935e0ac8b575db8141f650a93d5}
+      \strng{fullhash}{2cbc0935e0ac8b575db8141f650a93d5}
+      \strng{bibnamehash}{2cbc0935e0ac8b575db8141f650a93d5}
+      \strng{authorbibnamehash}{2cbc0935e0ac8b575db8141f650a93d5}
+      \strng{authornamehash}{2cbc0935e0ac8b575db8141f650a93d5}
+      \strng{authorfullhash}{2cbc0935e0ac8b575db8141f650a93d5}
+      \strng{editorbibnamehash}{5d86cb6c7dc25654e694ef20afef27b1}
       \strng{editornamehash}{63f2eac6428e4ebff9fcd1e12afc12da}
-      \strng{editorfullhash}{5aa03baf40089e4df5d2e074c88d5a3e}
+      \strng{editorfullhash}{5d86cb6c7dc25654e694ef20afef27b1}
       \field{sortinit}{d}
       \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
       \field{extradatescope}{labelyear}
@@ -2131,10 +2129,10 @@
            given={Danilo},
            giveni={D\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=f21fa55e39ef6fc0ec32a3277adef1b8}{%
+        {{un=0,uniquepart=base,hash=2cbc0935e0ac8b575db8141f650a93d5}{%
            family={{de Singly}},
            familyi={d\bibinitperiod},
-           given={Francois},
+           given={François},
            giveni={F\bibinitperiod},
            givenun=0}}%
       }
@@ -2144,12 +2142,12 @@
       \list{publisher}{1}{%
         {LOM}%
       }
-      \strng{namehash}{580bde176b7a0f7173d7195eec464ccd}
-      \strng{fullhash}{580bde176b7a0f7173d7195eec464ccd}
-      \strng{bibnamehash}{580bde176b7a0f7173d7195eec464ccd}
-      \strng{authorbibnamehash}{580bde176b7a0f7173d7195eec464ccd}
-      \strng{authornamehash}{580bde176b7a0f7173d7195eec464ccd}
-      \strng{authorfullhash}{580bde176b7a0f7173d7195eec464ccd}
+      \strng{namehash}{81ac296d512da11ea7882a349c2de83e}
+      \strng{fullhash}{81ac296d512da11ea7882a349c2de83e}
+      \strng{bibnamehash}{81ac296d512da11ea7882a349c2de83e}
+      \strng{authorbibnamehash}{81ac296d512da11ea7882a349c2de83e}
+      \strng{authornamehash}{81ac296d512da11ea7882a349c2de83e}
+      \strng{authorfullhash}{81ac296d512da11ea7882a349c2de83e}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}

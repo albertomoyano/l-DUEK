@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-INTRODUCCION.md" sha256="c4659cedfa276679ce4b124c033767b5022a693463c7ff28f2e2878d01c8f609"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="b9d4407d61f9956cd3158df39dfa9d960ab1a275aee317503a6e107e08bdec7b"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="55ef1a09911069edbeb2d1c547649493f80fb6b6c04c30c4100e80f27874f65e"?><?gb-fuente archivo="articulos/a-03-CAP03.md" sha256="b86a1cbf747e602f6adf779d200ced6a69577a9ff8c2bac3986828169dd02620"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="8ec119e530f10d909db24a2b354156e7421835f421f582e6ce75be434d4f9686"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="72dc4ddfcc321b65d5d554d84c943e6ac6527434250f018bb4490ee391957611"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="4d3429373752b72f39f961da1b58b778dc573bfd4b1aa5b7fbbe1c3645fabc1e"?><?gb-fuente archivo="back-matter/bm-10-CODA.md" sha256="c6098d104b15a68231ac8cbc3974cf0f7de38f4fbdba20221193d9da17eb3732"?><?gb-fuente archivo="back-matter/bm-11-CV-AUTORES.md" sha256="0fae137e1969189dab3788c5d67a5444f30b6bd70468c2efda398e4eb2c1b862"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-INTRODUCCION.md" sha256="c4659cedfa276679ce4b124c033767b5022a693463c7ff28f2e2878d01c8f609"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="b9d4407d61f9956cd3158df39dfa9d960ab1a275aee317503a6e107e08bdec7b"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="67807180868f1813fdc3d16c0eb065f5ae71a505fb120ada7718f8ab2094d835"?><?gb-fuente archivo="articulos/a-03-CAP03.md" sha256="b86a1cbf747e602f6adf779d200ced6a69577a9ff8c2bac3986828169dd02620"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="8ec119e530f10d909db24a2b354156e7421835f421f582e6ce75be434d4f9686"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="72dc4ddfcc321b65d5d554d84c943e6ac6527434250f018bb4490ee391957611"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="4d3429373752b72f39f961da1b58b778dc573bfd4b1aa5b7fbbe1c3645fabc1e"?><?gb-fuente archivo="back-matter/bm-10-CODA.md" sha256="c6098d104b15a68231ac8cbc3974cf0f7de38f4fbdba20221193d9da17eb3732"?><?gb-fuente archivo="back-matter/bm-11-CV-AUTORES.md" sha256="0fae137e1969189dab3788c5d67a5444f30b6bd70468c2efda398e4eb2c1b862"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
   <title>Un tiempo diferente</title>
   <subtitle>Vida cotidiana y pandemia</subtitle>
   <biblioid class="isbn" role="print">978-950-793-487-2</biblioid>
@@ -74,6 +74,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
   </mediaobject>
 <bibliomisc role="lugar-bibliografia">por_capitulo</bibliomisc></info><chapter xml:lang="es" xml:id="cap-21" role="introduccion"><info>
   <title>Introducción</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -485,6 +486,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
     </biblioentry>
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-26"><info>
   <title>Pantallas apagadas y una difícil convivencia: los y las adolescentes</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -838,7 +840,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
       <author>
         <personname>
           <surname>de Singly</surname>
-          <firstname>Francois</firstname>
+          <firstname>François</firstname>
         </personname>
       </author>
       <editor role="organizer">
@@ -1229,6 +1231,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-27"><info>
   <title>Trabajar, estudiar y cuidar en pandemia: experiencias de tres jóvenes en el AMBA</title>
   <titleabbrev>Trabajar, estudiar y cuidar en pandemia:...</titleabbrev>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -1580,7 +1583,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
   </para>
   <blockquote>
     <para>
-      <quote>las personas jóvenes tuvieron que enfrentar situaciones que implicaban exigencias superiores a las que habían enfrentado hasta el momento o a las que esperaban enfrentar. A veces debieron asumir cargas inesperadas dentro de los hogares, otras cargaron con las consecuencias del empobrecimiento de sus familias y, en general, se vieron obligados a tomar parte de situaciones educativas poco comunes en las que se enfrentaban a prácticas que implicaban para muchísimos de ellos imposibilidades materiales</quote> (Semán, 2022: 187).
+      <quote>las personas jóvenes tuvieron que enfrentar situaciones que implicaban exigencias superiores a las que habían enfrentado hasta el momento o a las que esperaban enfrentar. A veces debieron asumir cargas inesperadas dentro de los hogares, otras cargaron con las consecuencias del empobrecimiento de sus familias y, en general, se vieron obligados a tomar parte de situaciones educativas poco comunes en las que se enfrentaban a prácticas que implicaban para muchísimos de ellos imposibilidades materiales</quote> <biblioref linkend="cap-27-bib-5287-NAVARRO2022"/> <phrase role="cite-suffix">pág. 187</phrase>.
     </para>
   </blockquote>
   <para>
@@ -1841,7 +1844,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
       <author>
         <personname>
           <surname>de Singly</surname>
-          <firstname>Francois</firstname>
+          <firstname>François</firstname>
         </personname>
       </author>
       <citetitle pubwork="book">Las sociologías del individuo</citetitle>
@@ -1997,6 +2000,26 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
       <issuenum>40</issuenum>
       <bibliosource><link xlink:href="https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/1446">https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/1446</link></bibliosource>
     </biblioentry>
+    <biblioentry xml:id="cap-27-bib-5287-NAVARRO2022" pubwork="book">
+      <editor role="organizer">
+        <personname>
+          <surname>Navarro</surname>
+          <firstname>Fernando</firstname>
+        </personname>
+      </editor>
+      <editor role="organizer">
+        <personname>
+          <surname>Semán</surname>
+          <firstname>Pablo</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Dolores, experiencias, salidas. Un reporte de las juventudes durante la pandemia en el AMBA</citetitle>
+      <publisher>
+        <publishername>RGC Libros</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2022</pubdate>
+    </biblioentry>
     <biblioentry xml:id="cap-27-bib-4239-MARTIN2023" pubwork="article">
       <author>
         <personname>
@@ -2077,6 +2100,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-25"><info>
   <title>Aislados y desorganizados. Los efectos de la desafiliación social en familias de sectores populares durante la pandemia</title>
   <titleabbrev>Aislados y desorganizados</titleabbrev>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -2488,6 +2512,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-28"><info>
   <title>Todos juntos, todo el día, todos los días: maternidad, trabajo y espacios domésticos</title>
   <titleabbrev>Todos juntos, todo el día, todos los días:...</titleabbrev>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -3050,6 +3075,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
     </biblioentry>
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-29"><info>
   <title>¿Todo sigue igual? La pandemia para los trabajadores esenciales</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -3355,6 +3381,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
     </biblioentry>
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-30"><info>
   <title>Cuidar y descuidar: las personas mayores como grupo de riesgo</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -4088,6 +4115,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
     </biblioentry>
 </bibliography></chapter><chapter xml:lang="es" xml:id="cap-22" role="otro"><info>
   <title>Coda</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
@@ -4138,6 +4166,7 @@ Más que una crónica de la pandemia, estas páginas ofrecen una reflexión sobr
 </para>
 </chapter><appendix xml:lang="es" xml:id="cap-23" role="sobre-autores"><info>
   <title>Sobre las autoras y los autores</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
   
   
   
